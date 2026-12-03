@@ -41,3 +41,5 @@ capturado;medio;estado;titulares_en_feed;titulares_nuevos;error
 2026-12-01T07:35:14Z;El Periódico de la Energía;ok;50;38;
 2026-12-02T07:35:47Z;pv magazine España;ok;10;8;
 2026-12-02T07:35:47Z;El Periódico de la Energía;error;0;0;not well-formed (invalid token): line 1033, column 3
+2026-12-03T07:39:20Z;pv magazine España;ok;10;6;
+2026-12-03T07:39:20Z;El Periódico de la Energía;ok;50;50;
